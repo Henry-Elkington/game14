@@ -1,0 +1,4 @@
+WRN 2026-05-03T19:45:49.064 ?.30683    server_start:197: Failed to start server: operation not permitted: /var/folders/g_/308hrlgs3116kkpyjkr3fkfr0000gn/T/nvim.henry/cGnwRD/nvim.30683.0
+WRN 2026-05-03T19:45:49.066 ?.30684    server_start:197: Failed to start server: operation not permitted: /var/folders/g_/308hrlgs3116kkpyjkr3fkfr0000gn/T/nvim.henry/6dIsX9/nvim.30684.0
+WRN 2026-05-03T19:46:00.723 ?.30691    server_start:197: Failed to start server: operation not permitted: /var/folders/g_/308hrlgs3116kkpyjkr3fkfr0000gn/T/nvim.henry/R3kY4H/nvim.30691.0
+WRN 2026-05-03T19:50:32.995 ?.31809    server_start:197: Failed to start server: operation not permitted: /var/folders/g_/308hrlgs3116kkpyjkr3fkfr0000gn/T/nvim.henry/2CK7Zh/nvim.31809.0

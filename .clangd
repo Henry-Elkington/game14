@@ -1,0 +1,18 @@
+CompileFlags:
+  Add:
+    - -std=c11
+    - -Wall
+    - -Wextra
+    - -Wpedantic
+    - -I.
+    - -I./components
+    - -I..
+    - -I../vendor/raylib-src/src
+    - -I../../vendor/raylib-src/src
+
+---
+If:
+  PathMatch: .*\.h
+CompileFlags:
+  Add:
+    - -xc-header
